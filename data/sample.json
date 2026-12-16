@@ -1,0 +1,13 @@
+{
+  "routine": {"id":"routine-demo-1","title":"Upper Strength","exercises":[
+    {"exercise_template_id":"bench-press","title":"Bench Press","sets":[{"weight_kg":80,"reps":5},{"weight_kg":80,"reps":5},{"weight_kg":80,"reps":4}]},
+    {"exercise_template_id":"barbell-row","title":"Barbell Row","sets":[{"weight_kg":70,"reps":8},{"weight_kg":70,"reps":8}]}
+  ]},
+  "workouts": [
+    {"id":"w1","start_time":"2026-11-16T10:00:00Z","exercises":[{"exercise_template_id":"bench-press","title":"Bench Press","sets":[{"weight_kg":80,"reps":5,"rpe":9},{"weight_kg":80,"reps":5,"rpe":9.5},{"weight_kg":80,"reps":4,"rpe":10}]}]},
+    {"id":"w2","start_time":"2026-11-23T10:00:00Z","exercises":[{"exercise_template_id":"bench-press","title":"Bench Press","sets":[{"weight_kg":80,"reps":5,"rpe":9},{"weight_kg":80,"reps":4,"rpe":9.5},{"weight_kg":80,"reps":4,"rpe":10}]}]},
+    {"id":"w3","start_time":"2026-11-30T10:00:00Z","exercises":[{"exercise_template_id":"bench-press","title":"Bench Press","sets":[{"weight_kg":80,"reps":5,"rpe":9.5},{"weight_kg":80,"reps":5,"rpe":10},{"weight_kg":80,"reps":3,"rpe":10}]}]},
+    {"id":"w4","start_time":"2026-12-07T10:00:00Z","exercises":[{"exercise_template_id":"bench-press","title":"Bench Press","sets":[{"weight_kg":80,"reps":5,"rpe":9.5},{"weight_kg":80,"reps":4,"rpe":10},{"weight_kg":80,"reps":4,"rpe":10}]}]},
+    {"id":"w5","start_time":"2026-12-14T10:00:00Z","exercises":[{"exercise_template_id":"bench-press","title":"Bench Press","sets":[{"weight_kg":80,"reps":5,"rpe":10},{"weight_kg":80,"reps":4,"rpe":10},{"weight_kg":80,"reps":3,"rpe":10}]}]}
+  ]
+}
