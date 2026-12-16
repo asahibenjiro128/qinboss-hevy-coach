@@ -1,0 +1,1 @@
+{"name":"qinboss-hevy-coach","version":"0.1.0","private":true,"type":"module","description":"Approval-first AI coach for Hevy Labs","scripts":{"start":"node src/server.js","demo":"node scripts/demo.js","test":"node --test"},"engines":{"node":">=20"}}
