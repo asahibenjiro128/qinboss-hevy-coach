@@ -1,0 +1,12 @@
+import { readFileSync } from 'node:fs';
+import { proposeRoutineChange } from '../src/coach.js';
+import { ProposalStore } from '../src/store.js';
+const sample = JSON.parse(readFileSync(new URL('../data/sample.json', import.meta.url)));
+const store = new ProposalStore(proposeRoutineChange(sample));
+const p = store.list()[0];
+console.log('=== PROPOSAL (belum diterapkan) ==='); console.log(JSON.stringify(p, null, 2));
+console.log('\nRoutine sebelum approval:', JSON.stringify(sample.routine.exercises[0].sets));
+store.decide(p.id, 'approved');
+const next = store.apply(p.id, sample.routine);
+console.log('\n=== SESUDAH APPROVE ==='); console.log(JSON.stringify(next.exercises[0].sets, null, 2));
+console.log('\n=== AUDIT LOG ==='); console.log(JSON.stringify(store.audit, null, 2));
